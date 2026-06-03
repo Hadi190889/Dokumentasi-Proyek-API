@@ -1,0 +1,8 @@
+# Arsitektur Sistem
+
+Dokumentasi ini menjelaskan arsitektur tingkat tinggi dari sistem API kami.
+
+## Struktur Komponen
+* **Frontend**: ReactJS
+* **Backend**: Node.js dengan Express
+* **Database**: PostgreSQL
